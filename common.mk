@@ -101,7 +101,8 @@ PRODUCT_PACKAGES += \
     libreverbwrapper \
     libvisualizer \
     libvolumelistener \
-    SamsungDAP
+    SamsungDAP \
+    SamsungSoundAlive
 
 TARGET_EXCLUDES_AUDIOFX := true
 
