@@ -94,6 +94,7 @@ PRODUCT_PACKAGES += \
     libdownmix \
     libdynproc \
     libeffectproxy \
+    libeffectproxy_sec \
     libldnhncr \
     libqcompostprocbundle \
     libqcomvisualizer \
